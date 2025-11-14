@@ -14,7 +14,8 @@ pip install -r requirements.txt
 ```
 
 
-
+ISIC数据集下载地址为：https://challenge.isic-archive.com/data/#2018
+(download 2.6GB)那个
 ## Usage
 
 ### 1. Training
